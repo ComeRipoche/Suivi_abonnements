@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes Abonnements</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="abonnements.css">
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <div class="wrap">
+
+    <!-- Header -->
+    <header>
+      <p class="eyebrow">Bourso Business</p>
+      <h1>Mes <em>abonnements</em><br>en cours</h1>
+      <p class="subtitle">Vue d'ensemble des charges récurrentes mensuelles — pour décider<br>ce qui vaut vraiment le coup de garder.</p>
+    </header>
+
+    <!-- Statistiques globales (injectées par JS) -->
+    <div class="summary">
+      <div class="summary-item">
+        <p class="summary-label">Total / mois</p>
+        <p class="summary-value danger" id="stat-month">—</p>
+      </div>
+      <div class="summary-item">
+        <p class="summary-label">Total / an</p>
+        <p class="summary-value" id="stat-year">—</p>
+      </div>
+      <div class="summary-item">
+        <p class="summary-label">Abonnements actifs</p>
+        <p class="summary-value highlight" id="stat-count">—</p>
+      </div>
+    </div>
+
+    <!-- Liste des abonnements actifs (rendu par JS) -->
+    <p class="section-title">Détail des abonnements</p>
+    <div class="cards" id="cards-list"></div>
+
+    <!-- Graphique barres (rendu par JS) -->
+    <div class="bar-wrap">
+      <p class="section-title">Ce qui coûte le plus cher</p>
+      <div class="bars" id="bars"></div>
+    </div>
+
+    <!-- Footer (rendu par JS) -->
+    <p class="footer-note" id="footer-note"></p>
+
+  </div>
+
+  <script src="abonnements.js"></script>
+</body>
+</html>
